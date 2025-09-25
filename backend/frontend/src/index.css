@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* DaisyUI is configured in tailwind.config.js, not via @plugin */
+
+.flex-1::-webkit-scrollbar{
+    display: none;
+}
